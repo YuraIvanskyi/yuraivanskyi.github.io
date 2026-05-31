@@ -1,0 +1,42 @@
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  .cv-document {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+
+  a {
+    color: var(--color-text);
+    text-decoration: none;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75rem;
+    color: var(--color-muted);
+  }
+
+  .experience-item,
+  .education-item {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .cv-pair-columns {
+    grid-template-columns: 2fr 3fr;
+  }
+
+  .tag {
+    border-color: var(--color-border);
+    background: transparent;
+  }
+}

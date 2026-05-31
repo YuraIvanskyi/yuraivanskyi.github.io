@@ -1,16 +1,305 @@
 <!DOCTYPE html>
 <html lang="en">
-  <!--Are you lost, my child?-->
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" href="/favicon.ico" />
-    <!-- in your header -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bio - Yuriy Ivanskyi</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Yurii Ivanskyi — Senior AQA, Automation Engineer, SDET, Teacher">
+  <title>Yurii Ivanskyi — CV</title>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <main class="cv-document">
+
+    <header class="cv-header">
+      <div class="cv-header__identity">
+        <div class="cv-header__name-box">
+          <h1 class="cv-header__name">Yurii Ivanskyi</h1>
+          <p class="cv-header__headline">Senior AQA, Automation Engineer, SDET, Teacher</p>
+        </div>
+        <p class="cv-header__location">Lviv, Ukraine</p>
+        <div class="cv-header__contact">
+          <a class="cv-header__contact-item" href="mailto:yuraivanskyi@gmail.com">yuraivanskyi@gmail.com</a>
+          <span class="cv-header__contact-item cv-header__contact-item--label">·</span>
+          <a class="cv-header__contact-item" href="tel:+380961951456">+380961951456</a>
+        </div>
+        <nav class="cv-header__social" aria-label="Social links">
+          <a href="https://www.linkedin.com/in/yuraivanskyi">LinkedIn</a>
+          <a href="https://github.com/YuraIvanskyi">GitHub</a>
+          <a href="https://twitter.com/i1skyi">Twitter</a>
+          <a href="https://www.facebook.com/yurii.ivanskyi">Facebook</a>
+          <a href="https://www.instagram.com/yuriyivanskyi">Instagram</a>
+          <a href="https://www.twitch.tv/i1skyi">Twitch</a>
+        </nav>
+      </div>
+      <img
+        class="cv-header__photo"
+        src="assets/images/me.png"
+        alt="Yurii Ivanskyi"
+        width="120"
+        height="120"
+      >
+    </header>
+
+    <section class="cv-section" id="goals">
+      <h2 class="section-title">Job Preferences &amp; Goals</h2>
+      <p class="cv-text">
+        Automation is my passion, thus I'm always looking for projects which can embrace and benefit from it.
+        My working domains are flexible, from finance and education to gamedev and media. I'm eager to dive deep
+        into business approaches to create automated opportunities both in Quality Assurance and Workflows
+        Engineering with almost 10 years of commercial experience.
+      </p>
+    </section>
+
+    <section class="cv-section" id="skills-primary">
+      <h2 class="section-title">Skills — Primary</h2>
+      <ul class="cv-list">
+        <li>Traditional automation testing using Python, JavaScript in the past</li>
+        <li>Agentic AI testing and engineering with various known and in-house tools</li>
+        <li>Automated workflows and routine automations</li>
+        <li>Automation infrastructure setup, CI/CD, basic k8s, Jenkins</li>
+        <li>Game &amp; software quality assurance: web, mobile, API</li>
+        <li>Visual automation testing with OpenCV and/or AI visual model</li>
+        <li>Documentation, test plans, test strategies, reporting</li>
+      </ul>
+    </section>
+
+    <section class="cv-section" id="skills-secondary">
+      <h2 class="section-title">Skills — Secondary</h2>
+      <ul class="cv-list">
+        <li>A bit of front-end development (raw or using Vue)</li>
+        <li>Tool tinkering here and there (plugins, addons, etc.)</li>
+        <li>Common SQL knowledge to power other activities</li>
+        <li>Operating in agile project environments</li>
+        <li>Handling, organising and leading small teams</li>
+        <li>Teaching &amp; mentorship for kids, students, juniors</li>
+      </ul>
+    </section>
+
+    <div class="cv-pair-columns">
+      <section class="cv-section" id="languages">
+        <h2 class="section-title">Languages</h2>
+        <dl class="languages-list">
+          <div class="languages-row"><dt>Ukrainian</dt><dd>Native</dd></div>
+          <div class="languages-row"><dt>English</dt><dd>Fluent</dd></div>
+          <div class="languages-row"><dt>Japanese</dt><dd>N5</dd></div>
+          <div class="languages-row"><dt>German</dt><dd>Beginner</dd></div>
+          <div class="languages-row"><dt>Polish</dt><dd>Beginner</dd></div>
+          <div class="languages-row"><dt>Korean</dt><dd>In progress</dd></div>
+          <div class="languages-row"><dt>Russian</dt><dd>Fluent</dd></div>
+        </dl>
+      </section>
+
+      <section class="cv-section" id="tech-stack">
+        <h2 class="section-title">Tech Stack &amp; Tools</h2>
+        <div class="tag-grid">
+          <span class="tag">Python (8y exp.)</span>
+          <span class="tag">JavaScript (2y exp.)</span>
+          <span class="tag">Pytest</span>
+          <span class="tag">Selene, Selenium</span>
+          <span class="tag">n8n, Ollama</span>
+          <span class="tag">HTML5, CSS3</span>
+          <span class="tag">Vue.js 2/3, Vuetify, Tailwind CSS</span>
+          <span class="tag">Basic OpenCV (Python)</span>
+          <span class="tag">Basic GCP, AWS</span>
+          <span class="tag">MSSQL Server</span>
+          <span class="tag">Docker, Kubernetes</span>
+          <span class="tag">Git, GitLab</span>
+          <span class="tag">Jenkins</span>
+          <span class="tag">Jira, Confluence</span>
+          <span class="tag">Cursor, Codex</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="cv-section" id="experience">
+      <h2 class="section-title">Experience</h2>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">Senior Automation QA</h3>
+            <p class="experience-item__company">VisiQuate</p>
+          </div>
+          <span class="experience-item__period">08/2022 – Now</span>
+        </div>
+        <p class="experience-item__summary">
+          My role is to be part of an AQA team that strives to optimise QA procedures.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Contributing to the general test codebase</li>
+          <li>Upgrading and supporting automation framework &amp; infrastructure</li>
+          <li>Implementing cross-application autotest solutions</li>
+          <li>Adding and embracing AI emergence in AQA routines</li>
+          <li>Implementing automated agentic workflows in n8n and other tools</li>
+          <li>Helping manual teams to streamline defect discovery and prevention</li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">Computer Science Teacher</h3>
+            <p class="experience-item__company">General Mid/High School</p>
+          </div>
+          <span class="experience-item__period">09/2024 – Now</span>
+        </div>
+        <p class="experience-item__summary">
+          Teaching general school curriculum for grades 5–11.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Working with kids of different ages</li>
+          <li>Teaching basic PC operating, programming and IT awareness concepts</li>
+          <li>Taking part in dedicated school activities and assisting as a tech specialist</li>
+          <li>Attending regular CS improvement courses for teachers</li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">Server Test Engineer</h3>
+            <p class="experience-item__company">Amazon Games</p>
+          </div>
+          <span class="experience-item__period">03/2022 – 04/2022</span>
+        </div>
+        <p class="experience-item__summary">
+          Cancelled due to russian invasion and inability to relocate to Germany.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Leading server test-related tasks in Europe</li>
+          <li>Investigating bugs on live, scale test problems, or other server/service bugs that need more info/logs/metrics</li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">QA R&amp;D Lead</h3>
+            <p class="experience-item__company">Gameloft</p>
+          </div>
+          <span class="experience-item__period">03/2020 – 02/2022</span>
+        </div>
+        <p class="experience-item__summary">
+          My role included being both team and tech lead in QA R&amp;D team, creating and delivering
+          solutions for QA process optimisation/automation by means of scripting and/or development.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Conduct QA R&amp;D team building &amp; growth processes</li>
+          <li>Provide required technical expertise for the team &amp; other adjacent teams onsite and overseas</li>
+          <li>Organise and prioritise assigned tasks</li>
+          <li>Being the guy who googles the issue first</li>
+          <li>Monitoring and contributing to traditional automation approaches within company</li>
+          <li>Prototyping and development of custom game automation tools, ideas and initiatives</li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">QA Automation</h3>
+            <p class="experience-item__company">Gameloft</p>
+          </div>
+          <span class="experience-item__period">01/2018 – 03/2020</span>
+        </div>
+        <p class="experience-item__summary">
+          Taking part in automation and testing of various games of multiple genres &amp; complexities.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Creating E2E scripts for testing purposes</li>
+          <li>Using internal tools &amp; services to perform automation testing for GUI and server-side cases</li>
+          <li>Contributing to traditional automation approaches within company</li>
+          <li>Participating in various game automation initiatives</li>
+        </ul>
+      </article>
+
+      <article class="experience-item">
+        <div class="experience-item__header">
+          <div>
+            <h3 class="experience-item__title">QA Tester</h3>
+            <p class="experience-item__company">Gameloft</p>
+          </div>
+          <span class="experience-item__period">03/2017 – 01/2018</span>
+        </div>
+        <p class="experience-item__summary">
+          My main activity was to test the game, find and describe the bugs on assigned tasks.
+        </p>
+        <ul class="experience-item__highlights">
+          <li>Identify and isolate bugs on assigned tasks</li>
+          <li>Describe found bugs clearly and concisely</li>
+          <li>Organise and prioritise assigned tasks</li>
+          <li>Provide clear and correct task results</li>
+          <li>Produce valid test cases based on documentation</li>
+          <li>Create own test cases based on gaming experience and creative point of view</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="cv-section" id="education">
+      <h2 class="section-title">Education</h2>
+
+      <article class="education-item">
+        <h3 class="education-item__degree">Master's Degree</h3>
+        <p class="education-item__institution">Drohobych State Pedagogical University of Ivan Franko</p>
+        <p class="education-item__field">Education — Informatics</p>
+        <p class="education-item__period">2025 – 2026</p>
+      </article>
+
+      <article class="education-item">
+        <h3 class="education-item__degree">PM Excellence Course</h3>
+        <p class="education-item__institution">Lviv IT PM School</p>
+        <p class="education-item__field">Project management</p>
+        <p class="education-item__period">2020 – 2021</p>
+      </article>
+
+      <article class="education-item">
+        <h3 class="education-item__degree">Master's Degree</h3>
+        <p class="education-item__institution">Lviv Polytechnic National University</p>
+        <p class="education-item__field">Software Engineering</p>
+        <p class="education-item__period">2018 – 2020</p>
+      </article>
+
+      <article class="education-item">
+        <h3 class="education-item__degree">Bachelor's Degree</h3>
+        <p class="education-item__institution">Lviv Polytechnic National University</p>
+        <p class="education-item__field">Software Engineering</p>
+        <p class="education-item__period">2014 – 2018</p>
+      </article>
+
+      <article class="education-item">
+        <h3 class="education-item__degree">Student</h3>
+        <p class="education-item__institution">Horodok Gymnasium, Horodok</p>
+        <p class="education-item__field">Foreign Languages</p>
+        <p class="education-item__period">2003 – 2014</p>
+      </article>
+    </section>
+
+    <section class="cv-section" id="projects">
+      <h2 class="section-title">Personal Activities &amp; Projects</h2>
+      <ul class="cv-list">
+        <li>Improving technical skills in various fields</li>
+        <li>Social knowledge sharing &amp; education</li>
+        <li>Injecting AI into personal workflow: local LLMs, orchestrators, etc.</li>
+        <li>Hobbyist game &amp; tooling development</li>
+        <li>Diving into literature</li>
+      </ul>
+    </section>
+
+    <section class="cv-section" id="trivia">
+      <h2 class="section-title">Trivia</h2>
+      <p class="cv-text">Personal interests beyond work.</p>
+      <ul class="cv-list">
+        <li>Avid gamer across MMORPGs, MOBAs, RPGs, and FPS; standouts include Dragon Age, Divinity: Original Sin 2, and Titan Quest.</li>
+        <li>Enjoys bold cuisine — Thai food, barbecue, and hot sauces on the serious end of the Scoville scale.</li>
+        <li>YouTube: filmmaking, astrophysics, science, history, mythology, and the occasional meme deep-dive.</li>
+        <li>Music: metal across subgenres (power, symphonic, folk, and more), rock, and composers such as Antti Martikainen and Trevor Morris.</li>
+        <li>Sports: football, volleyball, tennis, snooker; gym and daily activity — rarely turns down a table-football challenge.</li>
+        <li>Pop culture: MCU, fantasy literature, manga and anime, plus selective series like The Boys.</li>
+      </ul>
+    </section>
+
+  </main>
+  <script src="js/main.js" defer></script>
+</body>
 </html>
